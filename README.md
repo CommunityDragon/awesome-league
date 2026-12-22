@@ -43,6 +43,8 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [Disenchanter](https://github.com/marvinscham/disenchanter) - Mass disenchant loot like champion shards, skin shards, mythic essence and more.
 
+* [Hexgate](https://hexgate.app/) - Desktop overlay that reorders item builds against the enemy team using the Live Client Data API, imports rune pages in champion select, and analyzes finished games from the match timeline.
+
 * [Hextech Friends](https://hextechfriends.github.io/) - Enables you to invite a lot of people at once.
 
 * [Hwei's Brush](https://github.com/rico-vz/Hweis-Brush) - Change your League of Legends Profile background to any splash art of your choice.
@@ -114,6 +116,8 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 * [LeagueStreams.gg](https://leaguestreams.gg) - Browse through Live League of Legends Streams with in-Game Informations or watch thousands of VODs by Champion, Lane or even Opponent.
 
 * [Weered](https://weered.ca) - Lobby and voice-room platform for League communities; pulls summoner profiles, ranked leaderboards, and free rotation via the Riot API.
+
+* [ggez.gg](https://ggez.gg/) - Champion builds, tier lists and summoner profiles built from Emerald+ ranked games via the Riot API, with per-patch impact pages and an AI match review.
 
 * [Streakly.gg](https://streakly.gg) - League of Legends stats site built around win and loss streaks, showing current and all-time best streaks, per-champion runs, and a heatmap of recent matches.
 
