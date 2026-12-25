@@ -119,6 +119,8 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [ggez.gg](https://ggez.gg/) - Champion builds, tier lists and summoner profiles built from Emerald+ ranked games via the Riot API, with per-patch impact pages and an AI match review.
 
+* [OddiseusWire](https://oddiwire.com/esports-api.html) - Esports odds API with live and pre-match League of Legends match odds and a no-vig probability for each price. Free plan available.
+
 ## Content Creation
 
 * [League Director](https://github.com/RiotGames/leaguedirector) - Official tool for making advanced League of Legends replays.
