@@ -73,6 +73,8 @@ Join the [Riot Games Third Party Developer Community](https://discordapp.com/inv
 
 * [Mimic](http://mimic.molenzwiebel.xyz/) - Allows you to control your client from your phone.
 
+* [N1THIUM](https://asatrocky.github.io/N1THIUM/) - Lightweight Windows companion that picks runes, spells and items against the enemy champions, shows an in-game overlay with gold difference and CS per minute, and reviews finished matches.
+
 * [Nemo](https://nemo.gg/) - Recommends champions to pick/ban, provides information about players, imports runes, spells, and item sets.
 
 * [PassCalc](https://github.com/Fumi24/PassCalc) - A calculator for League of Legends passes.
